@@ -17,8 +17,8 @@ name = "Serve static"
 mode = "parallel"
 
 [[workflows.workflow.tasks]]
-task = "shell.exec"
-args = ""
+task = "workflow.run"
+args = "Run Cmd"
 
 [[workflows.workflow]]
 name = "Run Cmd"
@@ -27,7 +27,7 @@ author = 31163641
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "pkill -f \"node server.js\" 2>/dev/null; sleep 2 && cd "
+args = " pkill -f \"node server.js\" 2>/dev/null; sleep 2 && cd netflix-clone && npm run dev"
 
 [[ports]]
 localPort = 80
